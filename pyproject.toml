@@ -1,0 +1,29 @@
+[project]
+name = "clipseg"
+version = "0.1.0"
+description = "Zero-shot object detection and segmentation REST API powered by CLIPSeg"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+keywords = ["clipseg", "segmentation", "object-detection", "clip", "vision", "fastapi"]
+
+dependencies = [
+    "fastapi>=0.115.7",
+    "matplotlib>=3.10.0",
+    "opencv-python>=4.11.0.86",
+    "python-dotenv>=1.0.0",
+    "python-multipart>=0.0.20",
+    "scipy>=1.15.1",
+    "sympy>=1.13.0",
+    "torch>=2.5.1",
+    "torchaudio>=2.5.1",
+    "torchvision>=0.20.1",
+    "transformers>=4.48.0",
+    "uvicorn>=0.34.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "requests>=2.32.0",
+    "jupyter>=1.1.0",
+]
